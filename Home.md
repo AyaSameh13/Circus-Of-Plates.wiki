@@ -10,6 +10,7 @@ Circus of plates is a multi-player game, depends on how fast you go and catch th
 
 ***
 ## Settings
+
 <a><img src="https://image.ibb.co/hWze0G/settings.jpg" alt="settings" border="0"></a>
 
 ### The game supports up to 4 players
@@ -28,6 +29,7 @@ All players and objects are loaded from a specific directory in the game folder,
 ***
 ## The game
 The game depends on a timer, once it ends, the winner is announced according to the player's score
+
 <a><img src="https://preview.ibb.co/nQ7oub/game.jpg" alt="game" border="0"></a>
 
 3-players 
